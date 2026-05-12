@@ -1,5 +1,5 @@
 # SGI Frontend - Sistema de Gestión de Inventario
-
+> 📄 **Informe Técnico:** Podés leer el diseño del modelo y las estrategias de escalabilidad aquí: [Ver Informe PDF](./Informe_SGI.pdf)
 Frontend React para el Sistema de Gestión de Inventario (SGI) con FastAPI backend.
 
 ## Tecnologías
