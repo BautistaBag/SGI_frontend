@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'primereact/resources/themes/lara-light-blue/theme.css';
+@import 'primereact/resources/primereact.css';
+@import 'primeicons/primeicons.css';
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
